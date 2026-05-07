@@ -109,3 +109,9 @@ graph TD
 1. **Embedding-Averaging Initialization:** Instead of randomly initializing newly added vocabulary tokens for Urdu, the system calculates the mathematical mean of their constituent sub-word embeddings. This allows the teacher model to instantly understand the new tokens without full retraining.
 2. **Implementation-Agnostic Salience Pruning:** Instead of relying on raw attention scores (which break with Flash Attention or SDPA), the pruning module uses the **L2 norm of the input embeddings** as a proxy for token salience, normalized to `[0, 1]`.
 3. **Soft Pruning via Masking:** Tokens are not physically removed from the tensor (which would break batching). Instead, their `attention_mask` is flipped to `0`, ensuring the transformer ignores them computationally while maintaining rigid tensor shapes.
+
+
+# ─────────────────────────────────────────────
+# 7.3  Evaluate All Models (Translation)
+# ─────────────────────────────────────────────
+

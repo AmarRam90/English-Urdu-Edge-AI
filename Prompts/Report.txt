@@ -1,0 +1,21 @@
+
+
+DONOT modify anything.
+Keep everything as is. I want you to generate a COMPLETE detailed project_report.docx, with all the outputs,graphs and appropriate artifacts, ALL of them, added into it. The project_report.docx should cover EVERY line of code, EVERY component, EVERY dependency, the ENTIRE system architecture, the purpose of EVERY code block, why it is needed, and if any changes were made to it, what would be the effect. These are just some of the things that you need to ABSOLUTELY mention in the project_report.docx. You MUST include much, much more details, concepts and reasonings. The report should be as long you CAN make it. 
+
+
+project_report.docx
+ The report looks so extremely bad,. Here is what I want you to do:
+1. I want you to first read and understand this file thoroughly.
+1. Based on your understanding of the file, break it 1down into components.
+2. Use the components to generate a detailed explanation and description of the file.
+3. Adopt the persona of an LLM as a Judge
+4. Brutally validate this generated description of the file against the criteria of a very highly skilled report writer.
+5. Generate extremely detailed and thorough feedback from the validation process.
+6. Store the feedback in memory.
+7. Adopt the persona of a highly skilled report writer.
+8. Use the generated feedback to refine the generated project_report.docx
+9. Repeat the above process for 5 iterations.
+10. By the end of the 5th iteration, the system prompt that is a result of the 5th iteration will be considered as the final project_report.docx.
+
+generate a COMPLETE detailed project_report.docx, with all the outputs,graphs and appropriate artifacts, ALL of them, added into it. The project_report.docx should cover EVERY line of code, EVERY component, EVERY dependency, the ENTIRE system architecture, the purpose of EVERY code block, why it is needed, and if any changes were made to it, what would be the effect. These are just some of the things that you need to ABSOLUTELY mention in the project_report.docx. You MUST include much, much more details, concepts and reasonings. The report should be as long you CAN make it. 
